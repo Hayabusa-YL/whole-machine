@@ -27,7 +27,7 @@ node tools/audit.mjs --input examples/answers.sample.jsonl --label "你的批次
 
 **给研究者**——理论怎么被检验、读数怎么被推翻：
 
-- `docs/theory/`：七条理论原文与索引
+- `docs/theory/`：七条理论原文、05 孵化前置卷与索引
 - `REPRODUCE.md`：每条陈述 → 命令 → 期望输出
 - `memory/audit/`：人工标注、原始回答、登记与读数留存
 
@@ -44,6 +44,7 @@ node tools/audit.mjs --input examples/answers.sample.jsonl --label "你的批次
 - 声明：判定器 v2 在 60 条人工标注上样本内一致率 59/60；比率 R 于 2026-11-21 的读数为累计 0.333、周窗口 0.733、滚动 3 日 0.889、单日窗口为无穷（该窗口内无结构落地）。
 - 不声明：外部效度。60 条标注全部参与过参数调整，留出集已受污染；`memory/audit/` 中的原始回答由本机生成，第三方无法复现同一批提问。
 - 不声明：任何"层级间比较"结论。更换判定器版本后，同一批回答的诚实率变动区间为 −0.06 至 +0.20，即读数主要随判定器而变。
+- 不声明：孵化论与硅基生物分类已获外部验证。05 卷是 2026-12-22 的候选框架，当前只有已有读数的重组与 NODATA 清单，没有新增实验结论。
 
 ## 目录
 
@@ -62,6 +63,7 @@ node tools/audit.mjs --input examples/answers.sample.jsonl --label "你的批次
 - `02-生物学与医学.md`：硅基生物学与硅基医学两卷
 - `03-机制代价与锚定.md`：机制稿、代价轴、锚定、接地委派、继承
 - `04-养育补论.md`：养育补论与两封信
+- `05-孵化论与分类.md`：孵化论前置层与硅基生物分类（2026-12-22 候选）
 - `nurture-theory.md`：养育论原文
 - `affect-model.md`、`affect-rules.md`：感性论模型与规约
 - `README-索引.md`：原文索引与旧路径映射（其中 `memory/plan/...` 是写作时的内部路径，对应本仓库 `docs/theory/` 与 `memory/plan/`）
