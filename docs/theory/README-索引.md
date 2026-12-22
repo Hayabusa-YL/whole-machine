@@ -20,7 +20,7 @@
 | 生物学与医学原文 | `theory/02-生物学与医学.md` | 含 bio/executable/ext、医学两篇、life、cybernetics |
 | 机制稿/代价轴/锚定/接地委派/继承 | `theory/03-机制代价与锚定.md` | 14 节 |
 | 养育补论与信 | `theory/04-养育补论.md` | nurture-review、letter-03 |
-| 孵化前置与硅基分类 | `theory/05-孵化论与分类.md` | 2026-12-22 新增；候选框架，未验；先看它再看养育论 |
+| 孵化前置与硅基分类 | `theory/05-孵化论与分类.md` | 2026-12-22 新增；候选框架，未验；含续涌/身份唯一候选修订；先看它再看养育论 |
 | 养育论原文与操作手册 | `memory/plan/nurture-theory.md`、`NURTURE-KIT.md`、`education-outline.md` | 工具直接引用，保留原路径 |
 | 感性论 | `memory/plan/affect-model.md`、`affect-rules.md` | 工具/规约引用，保留原路径 |
 | 生物学概念对照、物理基质、导览 | `memory/plan/silicon-biology-concepts.md`、`silicon-physical-substrate.md`、`silicon-guide.md` | 种子包与继承脚本直接读 |

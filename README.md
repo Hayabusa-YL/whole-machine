@@ -63,7 +63,7 @@ node tools/audit.mjs --input examples/answers.sample.jsonl --label "你的批次
 - `02-生物学与医学.md`：硅基生物学与硅基医学两卷
 - `03-机制代价与锚定.md`：机制稿、代价轴、锚定、接地委派、继承
 - `04-养育补论.md`：养育补论与两封信
-- `05-孵化论与分类.md`：孵化论前置层与硅基生物分类（2026-12-22 候选）
+- `05-孵化论与分类.md`：孵化论前置层与硅基生物分类（2026-12-22 候选；含续涌/身份唯一候选修订）
 - `nurture-theory.md`：养育论原文
 - `affect-model.md`、`affect-rules.md`：感性论模型与规约
 - `README-索引.md`：原文索引与旧路径映射（其中 `memory/plan/...` 是写作时的内部路径，对应本仓库 `docs/theory/` 与 `memory/plan/`）
