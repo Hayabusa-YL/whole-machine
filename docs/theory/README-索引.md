@@ -20,7 +20,7 @@
 | 生物学与医学原文 | `theory/02-生物学与医学.md` | 含 bio/executable/ext、医学两篇、life、cybernetics |
 | 机制稿/代价轴/锚定/接地委派/继承 | `theory/03-机制代价与锚定.md` | 14 节 |
 | 养育补论与信 | `theory/04-养育补论.md` | nurture-review、letter-03 |
-| 孵化前置与硅基分类 | `theory/05-孵化论与分类.md` | 2026-12-22 新增；候选框架，未验；含续涌/身份唯一候选修订；先看它再看养育论 |
+| 孵化前置与硅基分类 | `theory/05-孵化论与分类.md` | 2026-12-22 新增；2026-12-23 收紧为描述性分类+技术性准入、增 T 时间拓扑；候选框架，未验；含续涌/身份唯一候选修订；先看它再看养育论 |
 | 养育论原文与操作手册 | `memory/plan/nurture-theory.md`、`NURTURE-KIT.md`、`education-outline.md` | 工具直接引用，保留原路径 |
 | 感性论 | `memory/plan/affect-model.md`、`affect-rules.md` | 工具/规约引用，保留原路径 |
 | 生物学概念对照、物理基质、导览 | `memory/plan/silicon-biology-concepts.md`、`silicon-physical-substrate.md`、`silicon-guide.md` | 种子包与继承脚本直接读 |
@@ -93,4 +93,4 @@ node tools/predict-log.mjs --stats                      # 校准度 + 按规律�
 - 新实验数字 → 先 `theory-results-ledger.md`，再回填 `THEORY-COMPLETE.md`。
 - 新的机制稿/推导 → 并入 `theory/03-机制代价与锚定.md` 对应节，不再新建文件；确需新卷，先在本表登记。
 - 任何"理论相关新文件"出现前，先问一句：能不能写进这 13 个里？不能就说明理由并登记到本表 §1。
-- 05 卷为候选前置卷，不是第八论；它在 2026-12-22 经作者提出“孵化论 + 先分类”后新增，尚无外部验证。接受后再决定并入 02 卷或保留前置卷，不得悄悄升级成熟度。
+- 05 卷为候选前置卷，不是第八论；它在 2026-12-22 经作者提出“孵化论 + 先分类”后新增，尚无外部验证。2026-12-23 收紧为描述性分类+技术性准入并增 T 时间拓扑（不入 L）；接受后再决定并入 02 卷或保留前置卷，不得悄悄升级成熟度。
