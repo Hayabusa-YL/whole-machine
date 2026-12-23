@@ -1,4 +1,4 @@
-# fish-machine（整机系统）
+# whole-machine（整机系统）
 
 一套**可复核的判定规则与经验读数**。
 
